@@ -103,7 +103,7 @@ pdf=OUT/'report.pdf'
 SimpleDocTemplate(str(pdf),pagesize=A4,leftMargin=42,rightMargin=42,topMargin=33,bottomMargin=43).build(story,onFirstPage=footer,onLaterPages=footer)
 assert len(PdfReader(pdf).pages)==2, 'Report must be exactly two pages'
 shutil.copyfile(pdf,ROOT/'report.pdf')
-(ROOT/'report.md').write_text('\n\n'.join(md)+'\n')
+(ROOT/'docs'/'report.md').write_text('\n\n'.join(md)+'\n')
 
 # OpenDocument Text (ODF), generated from the same content as the PDF.
 ns='xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0"'

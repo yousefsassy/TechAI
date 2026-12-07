@@ -1,4 +1,13 @@
-# TechStock AI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+  <img src="docs/assets/banner-light.svg" width="100%" alt="TechStock AI">
+</picture>
+
+[![CI](https://github.com/yousefsassy/TechAI/actions/workflows/ci.yml/badge.svg)](https://github.com/yousefsassy/TechAI/actions/workflows/ci.yml)
+
+**[Agent workflow](#agent-workflow) · [Requirements](#requirements) · [Setup](#setup) · [Use](#use) · [Configuration](#configuration) · [Project structure](#project-structure)**
+
+> **My role:** Team project. My contribution: the conversational shopping assistant enhancements.
 
 An AI shopping assistant for technology products in Tunisia. Search retailer offers, compare specifications and prices in TND, and manage a personal cart through an English, French or Arabic interface.
 
@@ -87,3 +96,12 @@ Restart after changing configuration. Email login codes require separately confi
 - `tests/`, `eval/` — automated tests and evaluation scenarios.
 
 Run Python checks with your virtual environment's Python: `python -m pytest -q`. Frontend checks: `npm --prefix frontend test` and `npm --prefix frontend run build`.
+
+## Documentation
+
+[Threat model](docs/threat_model.md) · [Verification](docs/verification.md) · [Error analysis](docs/errors.md) · [Postmortem](docs/postmortem.md) · [Conversational comparison](docs/conversational-comparison.md) · [Report](docs/report.md)
+
+## Limitations and next steps
+
+- A new installation starts with an empty catalog; live search depends on retailer sites staying reachable and structurally unchanged.
+- `backend/services/shopping.py` has grown large and is the first candidate for splitting.
